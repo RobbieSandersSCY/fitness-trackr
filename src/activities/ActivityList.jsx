@@ -1,8 +1,13 @@
+import ActivityListItem from "./ActivityListItem";
+
 export default function ActivityList({ activities }) {
   return (
     <ul>
       {activities.map((activity) => (
-        <li key={activity.id}>{activity.name}</li>
+        <ActivityListItem
+          key={activity.id}
+          activity={activity}
+        />
       ))}
     </ul>
   );
