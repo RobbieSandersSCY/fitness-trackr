@@ -19,7 +19,7 @@ export default function ActivityList({ activities, syncActivities }) {
 function ActivityListItem({ activity, syncActivities }) {
   const { token } = useAuth();
 
-  const [error, setError] = useState(null);
+  const [error, setError] = useState();
 
   const tryDelete = async () => {
     setError(null);
